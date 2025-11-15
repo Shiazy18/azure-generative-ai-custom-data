@@ -40,9 +40,6 @@ This exercise takes approximately 45 minutes.
 Create an Azure AI Foundry hub and project
 The features of Azure AI Foundry we're going to use in this exercise require a project that is based on an Azure AI Foundry hub resource.
 
-In a web browser, open the Azure AI Foundry portal at https://ai.azure.com and sign in using the username User1-56617854@LODSPRODMSLEARNMCA.onmicrosoft.com and the password vVquW94U. Close any tips or quick start panes that are opened the first time you sign in, and if necessary use the Azure AI Foundry logo at the top left to navigate to the home page, which looks similar to the following image (close the Help pane if it's open):
-
-Screenshot of Azure AI Foundry portal.
 
 In the browser, navigate to https://ai.azure.com/managementCenter/allResources and select Create new. Then choose the option to create a new AI hub resource.
 
